@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "mcp-weather": {
+      "type": "stdio",
+      "command": "/usr/local/bin/bun",
+      "args": ["run", "/Users/yuyijun/Desktop/learning/ai/mcp-weather/index.ts"]
+    }
+  }
+}
